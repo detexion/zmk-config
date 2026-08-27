@@ -10,16 +10,6 @@
 #include <dt-bindings/zmk/ext_power.h>
 
 / {
-    macros {
-        enye: enye {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <0>;
-            tap-ms = <0>;
-            bindings = <&macro_tap &kp TILDE &kp N>; // Example layout dependent sequence
-        };
-    };
-
 	keymap {
 		compatible = "zmk,keymap";
 
@@ -53,7 +43,7 @@
 &bt BT_CLR &bt BT_SEL 0     &bt BT_SEL 1      &bt BT_SEL 2      &bt BT_SEL 3 &bt BT_SEL 4                 &trans    &trans    &trans          &trans    &trans    &trans
 &kp F1     &kp F2           &kp F3            &kp F4            &kp F5       &kp F6                       &kp F7    &kp F8    &kp F9          &kp F10   &kp F11   &kp F12
 &kp GRAVE  &kp EXCL         &kp AT            &kp HASH          &kp DOLLAR   &kp PRCNT                    &kp CARET &kp AMPS  &kp KP_MULTIPLY &kp LPAR  &kp RPAR  &kp SQT
-&trans     &ext_power EP_ON &ext_power EP_OFF &ext_power EP_TOG &trans       &trans    &trans   &trans    &enye     &kp UNDER &kp KP_PLUS     &kp LBRC  &kp RBRC  &kp PIPE
+&trans     &ext_power EP_ON &ext_power EP_OFF &ext_power EP_TOG &trans       &trans    &trans   &trans    &trans     &kp UNDER &kp KP_PLUS     &kp LBRC  &kp RBRC  &kp PIPE
                                               &trans            &trans       &trans    &trans   &trans    &trans    &trans    &trans
 			>;
 
@@ -72,7 +62,7 @@
 &kp GRAVE &trans    &trans      &trans      &trans      &trans                       &bt BT_SEL 0   &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3    &bt BT_SEL 4    &kp DEL
 &kp GRAVE &kp kp_N1 &kp kp_N2   &kp kp_N3   &kp kp_N4   &kp kp_N5                    &kp kp_N6      &kp kp_N7       &kp UP          &kp kp_N9       &kp kp_N0       &trans
 &kp F1    &kp F2    &kp F3      &kp F4      &kp F5      &kp F6                       &trans         &kp LEFT        &kp DOWN        &kp RIGHT       &trans          &trans
-&kp F7    &kp F8    &kp F9      &kp F10     &kp F11     &kp F12   &trans   &trans    &enye          &kp MINUS       &kp EQUAL       &kp LBKT        &kp RBKT        &kp BSLH
+&kp F7    &kp F8    &kp F9      &kp F10     &kp F11     &kp F12   &trans   &trans    &trans          &kp MINUS       &kp EQUAL       &kp LBKT        &kp RBKT        &kp BSLH
                                 &trans      &trans      &trans    &trans   &trans    &trans         &trans          &bt BT_CLR
 			>;
 
